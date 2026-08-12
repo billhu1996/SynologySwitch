@@ -1,0 +1,72 @@
+{
+    "config": {
+        "flow_title": "Synology Switch",
+        "step": {
+            "user": {
+                "title": "Aggiungi Synology Switch",
+                "description": "Configura il tuo Synology DiskStation per il controllo dell'alimentazione.",
+                "data": {
+                    "url": "URL DSM",
+                    "mac": "Indirizzo MAC",
+                    "username": "Nome utente",
+                    "password": "Password",
+                    "secure": "Verifica certificato SSL",
+                    "timeout": "Timeout (secondi)",
+                    "version": "Versione DSM",
+                    "scan_interval": "Intervallo di polling (secondi)"
+                }
+            },
+            "reconfigure": {
+                "title": "Riconfigura Synology Switch",
+                "description": "Modifica la configurazione di controllo dell'alimentazione del tuo Synology DiskStation.",
+                "data": {
+                    "url": "URL DSM",
+                    "mac": "Indirizzo MAC",
+                    "username": "Nome utente",
+                    "password": "Password",
+                    "secure": "Verifica certificato SSL",
+                    "timeout": "Timeout (secondi)",
+                    "version": "Versione DSM",
+                    "scan_interval": "Intervallo di polling (secondi)"
+                }
+            }
+        },
+        "error": {
+            "invalid_mac": "Formato indirizzo MAC non valido",
+            "connection_error": "Impossibile connettersi al Synology",
+            "unknown_error": "Si è verificato un errore sconosciuto"
+        },
+        "abort": {
+            "already_configured": "Questo dispositivo è già configurato."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Modifica configurazione Synology Switch",
+                "description": "Modifica la configurazione di controllo dell'alimentazione del tuo Synology DiskStation.",
+                "data": {
+                    "url": "URL DSM",
+                    "mac": "Indirizzo MAC",
+                    "username": "Nome utente",
+                    "password": "Password",
+                    "secure": "Verifica certificato SSL",
+                    "timeout": "Timeout (secondi)",
+                    "version": "Versione DSM",
+                    "scan_interval": "Intervallo di polling (secondi)"
+                }
+            }
+        },
+        "error": {
+            "invalid_mac": "Formato indirizzo MAC non valido",
+            "unknown_error": "Si è verificato un errore sconosciuto"
+        }
+    },
+    "entity": {
+        "switch": {
+            "power": {
+                "name": "Alimentazione"
+            }
+        }
+    }
+}

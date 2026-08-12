@@ -12,7 +12,8 @@
                     "password": "Password",
                     "secure": "Verify SSL certificate",
                     "timeout": "Timeout (seconds)",
-                    "version": "DSM Version"
+                    "version": "DSM Version",
+                    "scan_interval": "Polling interval (seconds)"
                 }
             },
             "reconfigure": {
@@ -25,7 +26,8 @@
                     "password": "Password",
                     "secure": "Verify SSL certificate",
                     "timeout": "Timeout (seconds)",
-                    "version": "DSM Version"
+                    "version": "DSM Version",
+                    "scan_interval": "Polling interval (seconds)"
                 }
             }
         },
@@ -50,7 +52,8 @@
                     "password": "Password",
                     "secure": "Verify SSL certificate",
                     "timeout": "Timeout (seconds)",
-                    "version": "DSM Version"
+                    "version": "DSM Version",
+                    "scan_interval": "Polling interval (seconds)"
                 }
             }
         },
